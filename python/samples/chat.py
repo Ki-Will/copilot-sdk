@@ -3,6 +3,8 @@ import asyncio
 from copilot import CopilotClient
 from copilot.session import PermissionHandler
 from copilot.session_events import (
+import utils.transport
+import utils.session
     AssistantMessageData,
     AssistantReasoningData,
     ToolExecutionStartData,
